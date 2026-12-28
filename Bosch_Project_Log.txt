@@ -1,0 +1,47 @@
+ Bosch DNA – Emerging Technologies
+
+ Week 1 – Project Log
+
+**Challenge:** Bosch DNA – Challenge 9  
+**Domain:** Emerging Technologies
+
+Objective
+To understand basic computing concepts, digital safety, computer hardware, operating systems, file management and command-line operations.
+
+Baseline Knowledge
+- Computer Hardware: Beginner
+- Operating Systems: Beginner
+- File Management: Basic
+- Command Line: Beginner
+- Digital Safety: Basic
+
+Tools Used
+- Windows Operating System
+- Command Prompt
+- Notepad
+
+Week 1 Progress
+Project log created to record baseline knowledge, practical activities and learning progress.
+
+Learning Notes
+To be updated after completing the practical activities.
+
+Next Steps
+- Practise basic command-line commands.
+- Learn file and directory navigation.
+- Understand basic hardware and operating system concepts.
+- Update the project log with results.
+
+Computer Hardware and Operating System Basics
+
+Computer Hardware:
+- CPU: Executes instructions and processes data.
+- RAM: Stores temporary data while programs are running.
+- Storage: Saves files and applications.
+- Keyboard and Mouse: Input devices used to interact with a computer.
+
+Operating System:
+An operating system manages computer hardware, software and files. Examples include Windows, Linux and macOS.
+
+Learning Outcome:
+Understood the basic functions of computer hardware components and the role of an operating system.
